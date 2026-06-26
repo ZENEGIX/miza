@@ -18,7 +18,7 @@ class MizaClient : ClientModInitializer {
     companion object {
         const val MOD_ID = "miza"
 
-        private val GROUPS_KEY = KeyBinding("key.miza.groups", GLFW.GLFW_KEY_H, "key.categories.misc")
+        private val GROUPS_KEY = KeyBinding("key.miza.groups", GLFW.GLFW_KEY_H, KeyBinding.Category.MISC)
     }
 
     override fun onInitializeClient() {

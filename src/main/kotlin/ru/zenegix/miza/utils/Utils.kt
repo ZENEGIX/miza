@@ -5,10 +5,9 @@ import com.google.gson.GsonBuilder
 import com.google.gson.JsonElement
 import com.google.protobuf.ByteString
 import com.mojang.serialization.JsonOps
-import io.wispforest.owo.ui.component.ButtonComponent.Renderer
-import io.wispforest.owo.ui.core.Component
-import io.wispforest.owo.ui.core.ParentComponent
+import io.wispforest.owo.ui.core.ParentUIComponent
 import io.wispforest.owo.ui.core.Surface
+import io.wispforest.owo.ui.core.UIComponent
 import net.minecraft.text.Text
 import net.minecraft.text.TextCodecs
 import java.nio.ByteBuffer
@@ -34,7 +33,7 @@ fun UUID.toByteString(): ByteString {
     return ByteString.copyFrom(uuidByteBuffer.array())
 }
 
-inline fun <reified T : Component> ParentComponent.childById(id: String): T {
+inline fun <reified T : UIComponent> ParentUIComponent.childById(id: String): T {
     return childById(T::class.java, id)
 }
 

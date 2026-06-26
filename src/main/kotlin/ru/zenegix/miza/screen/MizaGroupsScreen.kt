@@ -6,7 +6,7 @@ import io.wispforest.owo.ui.component.LabelComponent
 import io.wispforest.owo.ui.component.TextBoxComponent
 import io.wispforest.owo.ui.container.FlowLayout
 import io.wispforest.owo.ui.container.ScrollContainer
-import io.wispforest.owo.ui.core.Component
+import io.wispforest.owo.ui.core.UIComponent
 import net.minecraft.text.Text
 import net.minecraft.util.Identifier
 import ru.zenegix.miza.MizaClient
@@ -327,9 +327,9 @@ class MizaGroupsScreen(
     class FloatingChild {
 
         private val parents: MutableList<FlowLayout> = mutableListOf()
-        private var child: Component? = null
+        private var child: UIComponent? = null
 
-        fun applyNewChild(newChild: Component?) {
+        fun applyNewChild(newChild: UIComponent?) {
             if (child == newChild) {
                 return
             }
